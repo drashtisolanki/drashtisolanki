@@ -22,12 +22,6 @@
 
 ---
 
-## 💡 Quote I Follow
-
-*"Consistency beats talent when talent doesn’t stay consistent."*
-
----
-
 ## 🌐 Connect With Me
 
 * 💼 LinkedIn: https://www.linkedin.com/in/drashti-solanki8782
